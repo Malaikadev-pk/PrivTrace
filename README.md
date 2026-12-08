@@ -5,6 +5,7 @@
 ![Maven](https://shields.io)
 ![DSA](https://shields.io)
 
+
 **PrivTrace** is a modern, dark-themed **JavaFX** desktop simulator demonstrating privacy-preserving contact tracing using core **Data Structures & Algorithms (DSA)** and **Differential Privacy**. The application models decentralized exposure tracking without storing real names, phone numbers, or GPS coordinates.
 
 ---
