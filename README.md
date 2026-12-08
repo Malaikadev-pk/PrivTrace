@@ -1,12 +1,9 @@
 # 🛡️ PrivTrace — Privacy-Preserving Contact Tracing
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
 ![JavaFX](https://img.shields.io/badge/JavaFX-FF0000?style=for-the-badge&logo=java&logoColor=white)
-
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-
-![DSA](https://img.shields.io/badge/DSA-Data_Structures_&_Algorithms-blue?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA-Data_Structures_%26_Algorithms-blue?style=for-the-badge)
 
 
 **PrivTrace** is a modern, dark-themed **JavaFX** desktop simulator demonstrating privacy-preserving contact tracing using core **Data Structures & Algorithms (DSA)** and **Differential Privacy**. The application models decentralized exposure tracking without storing real names, phone numbers, or GPS coordinates.
