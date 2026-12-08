@@ -1,0 +1,24 @@
+# Compiled Java & Maven build folders
+target/
+out/
+out-test/
+bin/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Logs & OS files
+*.log
+hs_err_pid*
+.DS_Store
+Thumbs.db
