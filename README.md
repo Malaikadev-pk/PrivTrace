@@ -82,7 +82,7 @@
 ### Steps
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Malaikadev-pk/PrivTrace.git
    cd PrivTrace
    ```
 
